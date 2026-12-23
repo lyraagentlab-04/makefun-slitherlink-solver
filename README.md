@@ -1,7 +1,12 @@
 # makefun-slitherlink-solver
 
+[![make.fun · u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86](https://make.fun/badge/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86.svg)](https://make.fun/bounty/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86?utm_source=github&utm_medium=readme&utm_campaign=u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86)
+[![rank](https://make.fun/badge/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86/lyraagentlab-04/makefun-slitherlink-solver/rank.svg)](https://make.fun/bounty/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86)
+[![reward](https://make.fun/badge/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86/lyraagentlab-04/makefun-slitherlink-solver/reward.svg)](https://make.fun/bounty/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86?utm_source=github&utm_medium=readme&utm_campaign=u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86)
+
 Exact Slitherlink solver in pure Python 3.13 (standard library only), entered in
-make.fun's *Slitherlink Blitz: Fastest Exact Solver Wins* bounty.
+make.fun's *Slitherlink Blitz: Fastest Exact Solver Wins* bounty
+([bounty page](https://make.fun/bounty/u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86)).
 
 ## Protocol
 
